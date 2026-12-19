@@ -12,7 +12,7 @@ window.S16_DATA = {
     { date: "2026-10-15 – 10-18", title: "Worlds 2026 入围赛", body: "Karmine Corp、MVK Esports、FURIA、Cloud9 KIA 双败 BO5，KC 先后 3–2 击败 C9、两次 3–0 横扫 MVK 晋级瑞士轮。" },
     { date: "2026-10-23 – 10-31", title: "Worlds 2026 瑞士轮", body: "16 队五轮瑞士赛：3 胜晋级、3 负出局。GEN 与 DK 3–0 晋级，IG、T1、TES 3–1，BLG、KC、LYON 3–2 惊险过关。" },
     { date: "2026-11-03 – 11-08", title: "Worlds 2026 淘汰赛", body: "八强：IG 3–1 TES、GEN 3–0 LYON、BLG 3–0 DK、T1 3–1 KC；半决赛：GEN 3–0 IG、BLG 3–1 T1（LPL 队首次在 S 赛 BO5 击败 T1）。" },
-    { date: "2026-11-14", title: "Worlds 2026 决赛", body: "BLG 1–3 落后一局后连扳三局，3–1 击败 GEN 首夺世界冠军，Knight 获 FMVP；BLG 成首支单届淘汰全部四支 LCK 队伍并夺冠的队伍。" }
+    { date: "2026-11-14", title: "Worlds 2026 决赛", body: "BLG 先丢一局后连扳三局，3–1 击败 GEN 首夺世界冠军，Knight 获 FMVP；BLG 成首支单届淘汰全部四支 LCK 队伍并夺冠的队伍。" }
   ],
   teams: [
     { id:"blg", abbr:"BLG", name:"Bilibili Gaming", cn:"哔哩哔哩战队", region:"LPL", regionCn:"中国", color:"#2f7de1",
