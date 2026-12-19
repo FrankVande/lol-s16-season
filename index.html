@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S16 · 2026 英雄联盟赛季档案 — MSI 与 Worlds 全记录</title>
+<meta name="description" content="记录 2026 英雄联盟 S16 赛季 MSI 与全球总决赛：20 支队伍的参赛历程、名次与阵容。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">LEAGUE OF LEGENDS · 2026 SEASON · S16</p>
+  <h1>英雄联盟 S16 赛季档案</h1>
+  <p class="lead">MSI 季中邀请赛与全球总决赛全记录 —— BLG「一穿四」登顶世界，HLE 在大田完成复仇夺冠。20 支队伍、两项大赛、一条完整时间线。</p>
+  <div class="champ-cards" id="champCards"></div>
+  <p class="cutoff" id="cutoffLine"></p>
+</header>
+
+<nav class="tabs" aria-label="赛事切换">
+  <button type="button" class="tab active" data-event="all">全部队伍</button>
+  <button type="button" class="tab" data-event="worlds">Worlds 2026</button>
+  <button type="button" class="tab" data-event="msi">MSI 2026</button>
+</nav>
+
+<main>
+  <section id="timelineSection">
+    <h2>赛季时间线</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section id="teamsSection">
+    <h2>参赛队伍 <span class="count" id="teamCount"></span></h2>
+    <div class="controls">
+      <div class="filters" id="regionFilters" role="group" aria-label="按赛区筛选"></div>
+      <input id="searchBox" type="search" placeholder="搜索队伍 / 选手名…" aria-label="搜索队伍或选手">
+    </div>
+    <p class="hint" id="eventHint"></p>
+    <div class="grid" id="teamGrid"></div>
+    <p class="empty" id="emptyMsg" hidden>没有符合条件的队伍，换个赛区或清空搜索试试。</p>
+  </section>
+
+  <section>
+    <h2>MSI 2026 名次表</h2>
+    <div class="tablewrap"><table id="msiTable"></table></div>
+  </section>
+
+  <section>
+    <h2>Worlds 2026 名次表</h2>
+    <div class="tablewrap"><table id="worldsTable"></table></div>
+  </section>
+</main>
+
+<footer>
+  <h2>主要信息来源</h2>
+  <ul class="sources" id="sourceList"></ul>
+  <p class="note">本站为非官方球迷档案，队徽以文字缩写呈现，未使用官方图片素材。名次与赛果核对至 2026-12-19；Cloud9 KIA 阵容取入围赛实际出场名单。</p>
+</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="close" id="modalClose" aria-label="关闭">×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
